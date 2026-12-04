@@ -2,11 +2,22 @@
 layout: faculty
 title: "Rosana Zenil-Ferguson"
 name: "Rosana Zenil-Ferguson"
-
+role: "Associate Professor"
+department: "Department of Biology"
+institution: "University of Kentucky"
+headshot: "https://github.com/user-attachments/assets/ec45a606-f0cd-4aa6-bc85-40ce8f94cf11"
+github: "roszenil"
+email: "roszenil@uky.edu"
+website: "roszenil.github.io"
+other_links:
+  - label: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=fddibuQAAAAJ&hl=en"
 ---
 
 ## About
 
-Faculty bio coming soon!
+The Zenil-Ferguson lab at the University of Kentucky develops new mathematical models and statistical tools to solve key questions of plant macroevolution. Our main focus is understanding how plant traits evolve and how they relate to the diversification patterns observed in the tree of life.
 
-If you are a faculty wishing to update this page, you can either use the [issue template](https://github.com/molevolworkshop/molevolworkshop.github.io/issues/new?template=faculty-profile.yml) (recommended) or you can directly edit [this](https://github.com/molevolworkshop/molevolworkshop.github.io/blob/main/_faculty/rosana-zenil-ferguson.md) page and submit a PR 
+
+#### Tutorials I have taught across workshops
+https://roszenil.github.io/mytutorials/contenido.html
