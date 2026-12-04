@@ -9,6 +9,9 @@ headshot: "https://github.com/user-attachments/assets/6bde5728-06c8-4aed-8241-86
 github: "roszenil"
 email: "roszenil@uky.edu"
 website: "roszenil.github.io"
+other_links:
+  - label: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=fddibuQAAAAJ&hl=en"
 ---
 
 ## About
