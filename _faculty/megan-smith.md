@@ -2,11 +2,15 @@
 layout: faculty
 title: "Megan Smith"
 name: "Megan Smith"
-
+role: "Assistant Professor"
+department: "Department of Biological Sciences"
+institution: "Mississippi State University"
+headshot: "https://github.com/user-attachments/assets/bac283bc-e6ee-422d-bf15-9be9b8508db5"
+github: "SmithLabBio"
+email: "ms4438@msstate.edu"
+website: "https://smithlabbio.github.io/"
 ---
 
 ## About
 
-Faculty bio coming soon!
-
-If you are a faculty wishing to update this page, you can either use the [issue template](https://github.com/molevolworkshop/molevolworkshop.github.io/issues/new?template=faculty-profile.yml) (recommended) or you can directly edit [this](https://github.com/molevolworkshop/molevolworkshop.github.io/blob/main/_faculty/megan-smith.md) page and submit a PR 
+My research focuses on developing methods for analyzing genomic data in an evolutionary context, and applies these methods to the study of terrestrial mollusks. I evaluate existing methods and develop novel methods (including machine learning methods) for analyzing genomic data to answer questions about species diversification. I combine field, lab, and computational work to study diversification in terrestrial snails and slugs.
