@@ -7,12 +7,12 @@ department: "Department of Evolution, Ecology and Organismal Biology; Department
 institution: "The Ohio State University"
 headshot: "https://github.com/user-attachments/assets/87b8b633-35f8-48e7-9755-4563c4fd8137"
 github: "lkubatko"
-website: "[https://www.asc.ohio-state.edu/kubatko.2/](url)"
+website: "https://www.asc.ohio-state.edu/kubatko.2/"
 other_links:
   - label: "ORCID"
-    url: "[https://orcid.org/0000-0002-5215-7144](url)"
+    url: "https://orcid.org/0000-0002-5215-7144"
   - label: "Google scholar"
-    url: "[https://scholar.google.com/citations?user=NXfqqyMAAAAJ&hl=en](url)"
+    url: "https://scholar.google.com/citations?user=NXfqqyMAAAAJ&hl=en"
 ---
 
 ## About
