@@ -8,7 +8,7 @@ institution: "University of Kentucky"
 headshot: "https://github.com/user-attachments/assets/6bde5728-06c8-4aed-8241-86a981a45d00"
 github: "roszenil"
 email: "roszenil@uky.edu"
-website: "roszenil.github.io"
+website: "https://roszenil.github.io"
 other_links:
   - label: "Google Scholar"
     url: "https://scholar.google.com/citations?user=fddibuQAAAAJ&hl=en"
