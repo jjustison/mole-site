@@ -10,8 +10,8 @@ If you are interested, you can apply by January 25th on the [MBL website](https:
 
 
 
-![Group photo from 2025 workshop](assets/img/group-photos/group-photo-2025b.png)
-_Above: Group Photo from 2025. ([key to names]({{ site.baseurl }}/group-photos/2025/))_
+![Group photo from 2025 workshop](assets/img/group-photos/group-photo-2026.png)
+_Above: Group Photo from 2026._
 
 
 
